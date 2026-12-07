@@ -1,0 +1,27 @@
+name: AldaraProtect
+version: 1.1.0
+main: dev.aldaraprotect.AldaraProtect
+api-version: '26.1'
+description: Aldara protection toolkit - stash finder (GriefPrevention claims) plus CoreProtect and InvSee++ shortcuts
+softdepend: [GriefPrevention]
+commands:
+  aldaraprotect:
+    description: Aldara protection toolkit
+    usage: /aldaraprotect <stash|inspect|lookup|rollback|restore|undo|near|invsee|endersee>
+permissions:
+  aldaraprotect.*:
+    description: Every AldaraProtect permission
+    default: op
+    children:
+      aldaraprotect.stash: true
+      aldaraprotect.coreprotect: true
+      aldaraprotect.invsee: true
+  aldaraprotect.stash:
+    description: /aldaraprotect stash (find stolen items, list claims)
+    default: op
+  aldaraprotect.coreprotect:
+    description: CoreProtect shortcuts (inspect, lookup, rollback, restore, undo, near)
+    default: op
+  aldaraprotect.invsee:
+    description: InvSee++ shortcuts (invsee, endersee, give, clear, clone)
+    default: op
